@@ -1,0 +1,89 @@
+/* Réinitialisation générale */
+*, ::before, ::after{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Style général */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Titre */
+h1{
+    font-family: Arial;
+    font-weight: lighter;
+    letter-spacing: 2px;
+    text-align: center;
+    padding: 30px 0;
+    font-size: 40px;
+}
+
+/* Conteneur principal */
+.container-global{
+    width: 70%;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Bloc question */
+.question-block{
+    padding: 15px 25px 25px;
+    margin: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+}
+
+/* Texte des questions */
+.question-block h4{
+    padding: 10px 0;
+    font-size: 22px;
+}
+
+/* Labels */
+.question-block label{
+    font-size: 20px;
+}
+
+/* Boutons radio agrandis */
+.question-block input[type="radio"]{
+    transform: scale(1.5);
+    margin: 10px;
+}
+
+/* Résultats */
+.resultats{
+    padding: 25px;
+    margin-bottom: 50px;
+    border-radius: 5px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+}
+
+/* Texte résultat */
+.aide, .note{
+    text-align: center;
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+/* Bouton */
+form button{
+    display: block;
+    margin: 20px auto;
+    padding: 20px 30px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+/* Animation erreur */
+.echec{
+    animation: echec 0.3s;
+}
+
+@keyframes echec{
+    0%{ transform: translateX(0); }
+    25%{ transform: translateX(5px); }
+    50%{ transform: translateX(-5px); }
+    100%{ transform: translateX(0); }
+}
